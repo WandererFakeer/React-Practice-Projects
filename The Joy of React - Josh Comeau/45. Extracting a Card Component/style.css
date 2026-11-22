@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-regular-webfont.woff2") format("woff2");
+  font-weight: 400;
+  font-size: normal;
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-medium-webfont.woff2") format("woff2");
+  font-weight: 500;
+  font-size: normal;
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-semibold-webfont.woff2") format("woff2");
+  font-weight: 600;
+  font-size: normal;
+  font-display: fallback;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Wotfard", sans-serif;
+}
+
+html {
+  --elevation-1:
+    0px 0.5px 1px hsl(0deg 0% 0% / 0.2), 0px 1px 2px hsl(0deg 0% 0% / 0.15),
+    0px 2px 4px hsl(0deg 0% 0% / 0.1);
+
+  --elevation-2:
+    0px 1px 2px hsl(0deg 0% 0% / 0.2), 0px 2px 4px hsl(0deg 0% 0% / 0.15),
+    0px 4px 8px hsl(0deg 0% 0% / 0.15), 0px 8px 16px hsl(0deg 0% 0% / 0.1);
+
+  --elevation-3:
+    0px 1px 2px hsl(0deg 0% 0% / 0.15), 0px 2px 4px hsl(0deg 0% 0% / 0.15),
+    0px 4px 8px hsl(0deg 0% 0% / 0.125), 0px 8px 16px hsl(0deg 0% 0% / 0.125),
+    0px 16px 32px hsl(0deg 0% 0% / 0.1), 0px 32px 64px hsl(0deg 0% 0% / 0.1);
+}
+
+body {
+  background-color: oklch(76.917% 0.15029 306.176);
+  padding: 2rem 1rem;
+}
+
+.root {
+  inline-size: min(100%, 550 / 16 * 1rem);
+  margin: 4.5rem auto 3rem;
+  display: grid;
+  gap: 4rem;
+}

@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  block-size: 100dvh;
+  padding-block: 0.5rem;
+}
+
+.root {
+  inline-size: min(100%, 800 / 16 * 1rem);
+  margin: auto;
+}
+
+h1 {
+  margin-block-end: 1.75rem;
+  padding-block-end: 0.5rem;
+  border-block-end: 1px solid oklch(82.686% 0.00147 285.413);
+  color: oklch(33.389% 0.00139 15.723);
+  font-size: clamp(1rem, 0.9619rem + 1.0169vw, 1.75rem);
+  font-weight: 550;
+  text-align: center;
+}

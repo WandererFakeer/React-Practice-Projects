@@ -1,0 +1,21 @@
+.letter {
+  inline-size: 100%;
+  block-size: 100%;
+  display: grid;
+  place-items: center;
+  color: oklch(1 0 0);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.correct {
+  background-color: oklch(50.028% 0.11635 154.563);
+}
+
+.misplaced {
+  background-color: oklch(56.626% 0.11602 93.857);
+}
+
+.incorrect {
+  background-color: oklch(34.422% 0.00168 106.849);
+}

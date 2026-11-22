@@ -1,0 +1,15 @@
+.products-text-data {
+  flex: 1;
+  display: grid;
+  gap: 1rem;
+}
+
+h1 {
+  font-size: clamp(1.25rem, 1.2373rem + 0.339vw, 1.5rem);
+}
+
+.description {
+  margin-block-start: 1rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}

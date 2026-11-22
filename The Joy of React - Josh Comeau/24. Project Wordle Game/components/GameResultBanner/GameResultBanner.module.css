@@ -1,0 +1,13 @@
+.win {
+  background-color: oklch(54.543% 0.10168 152.057);
+  inline-size: 100%;
+  padding-block: 1rem;
+  border-radius: 0.25rem;
+}
+
+.lose {
+  background-color: oklch(51.191% 0.16566 27.371);
+  inline-size: 100%;
+  padding-block: 1rem;
+  border-radius: 0.25rem;
+}

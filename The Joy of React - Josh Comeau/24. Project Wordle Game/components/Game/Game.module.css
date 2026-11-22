@@ -1,0 +1,8 @@
+.game-area {
+  margin: auto;
+  padding-inline: 1rem;
+  display: grid;
+  justify-items: center;
+  gap: 2.25rem;
+  position: relative;
+}

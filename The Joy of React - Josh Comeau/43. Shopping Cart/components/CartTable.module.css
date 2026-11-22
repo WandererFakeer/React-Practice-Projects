@@ -1,0 +1,21 @@
+.products-details {
+  inline-size: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.products-details :where(thead tr) {
+  border-block-end: 3px solid oklch(37.15% 0.00004 271.152);
+}
+
+th {
+  padding-block-end: 0.5rem;
+}
+
+.products-details :where(tbody tr):not(:last-of-type) {
+  border-block-end: 1px solid hsl(0deg 0% 50%);
+}
+
+td {
+  padding-block: 0.5rem;
+}

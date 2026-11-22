@@ -1,0 +1,24 @@
+@keyframes fameIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.banner {
+  position: absolute;
+  inset-inline: 1rem;
+  inset-block-end: 0;
+  color: oklch(1 0 0);
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .banner {
+    animation: fameIn 500ms ease-in;
+  }
+}

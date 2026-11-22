@@ -1,0 +1,20 @@
+.input-wrapper {
+  inline-size: min(100%, 320 / 16 * 1rem);
+  min-inline-size: 0;
+  align-self: end;
+  display: grid;
+  gap: 0.5rem;
+}
+
+label {
+  font-size: 1.1rem;
+}
+
+input[type="text"] {
+  min-inline-size: 0;
+  border: 2px solid oklch(35.197% 0.00167 106.856);
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  outline-offset: 4px;
+  font-size: 1.1rem;
+}
