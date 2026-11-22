@@ -16,7 +16,6 @@ const correct = getRandomElement(WORDS);
 console.log(`Correct Answer: ${correct}`);
 
 function Game() {
-  const [guess, setGuess] = React.useState("");
   const [guesses, setGuesses] = React.useState([]);
 
   const [isGameEnded, setIsGameEnded] = React.useState(false);
@@ -24,10 +23,9 @@ function Game() {
   function handleGuess(guessWord) {
     const correctGuesses = [...guesses, guessWord];
 
-    setGuess(guessWord);
     setGuesses(correctGuesses);
 
-    if (correct === guessWord || correctGuesses.length > GAME_CHANCES) {
+    if (correct === guessWord || correctGuesses.length >= GAME_CHANCES) {
       setIsGameEnded(true);
     }
   }
@@ -39,7 +37,7 @@ function Game() {
         Enter guess:{" "}
       </Input>
       <GameResultBanner
-        guess={guess}
+        guess={guesses[guesses.length - 1]}
         correct={correct}
         numberOfGuesses={guesses.length}
       />

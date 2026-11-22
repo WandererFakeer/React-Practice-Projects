@@ -7,7 +7,7 @@ import GAME_CHANCES from "../../constants.js";
 import Banner from "../Banner/Banner.jsx";
 
 function GameResultBanner({ guess, correct, numberOfGuesses }) {
-  if (guess === correct && numberOfGuesses <= GAME_CHANCES) {
+  if (guess === correct) {
     return (
       <Banner>
         <p className={styles.win}>
@@ -19,7 +19,7 @@ function GameResultBanner({ guess, correct, numberOfGuesses }) {
         </p>
       </Banner>
     );
-  } else if (numberOfGuesses >= GAME_CHANCES) {
+  } else if (numberOfGuesses === GAME_CHANCES) {
     return (
       <Banner>
         <p className={styles.lose}>
