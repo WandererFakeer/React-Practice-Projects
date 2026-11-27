@@ -1,16 +1,17 @@
 import range from "../utils.js";
 
 function Grid({ numRows, numCols }) {
+  const rowArray = range(numRows);
 
-  const rangeArray = range(numRows, numCols);
-
+  const columnArray = range(numCols);
+  
   return (
     <div className="container">
-      {rangeArray.map((row, outerIndex) => {
+      {rowArray.map((_, outerIndex) => {
         return (
           <div key={outerIndex} className="row">
-            {row.map((_, innerIndex) => {
-              return <div key={innerIndex} className="column" />;
+            {columnArray.map((_, innerIndex) => {
+              return <div key={innerIndex} className="column"></div>;
             })}
           </div>
         );

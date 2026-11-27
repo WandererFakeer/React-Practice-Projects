@@ -1,0 +1,52 @@
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.toggle {
+  --ball-size: 1rem;
+  --track-size: 3rem;
+  --ball-color: var(--color-primary, oklch(1 0 0));
+  --track-color: oklch(0 0 0);
+
+  appearance: none;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle::before {
+  background-color: var(--ball-color);
+  content: "";
+  inline-size: var(--ball-size);
+  block-size: var(--ball-size);
+  border-radius: 100%;
+  outline: 2px solid var(--track-color);
+  position: absolute;
+  inset-block-start: 75%;
+  inset-inline-start: 0%;
+  transform: translateY(-50%);
+  overflow: hidden;
+}
+
+.toggle::after {
+  background-color: var(--track-color);
+  content: "";
+  inline-size: var(--track-size);
+  block-size: 1px;
+  outline: 2px solid var(--track-color);
+  border-radius: 1px;
+  display: inline-block;
+}
+
+.toggle:checked::before {
+  inset-inline-start: 100%;
+  transform: translate(-100%, -75%);
+  box-shadow: -1px 1px 3px oklch(0% 0 0 / 0.6);
+}
+
+.toggle:focus-visible {
+  outline: 2px auto hsl(345deg 100% 50%);
+  outline-offset: 6px;
+}

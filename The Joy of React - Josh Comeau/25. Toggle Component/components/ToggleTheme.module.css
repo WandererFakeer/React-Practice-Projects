@@ -19,8 +19,7 @@ label {
 }
 
 .toggle {
-  -webkit-appearance: none;
-  -webkit-tap-highlight-color: transparent;
+  appearance: none;
   padding: 0.5rem;
   position: relative;
   cursor: pointer;
