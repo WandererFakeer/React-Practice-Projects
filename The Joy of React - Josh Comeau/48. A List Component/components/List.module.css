@@ -1,0 +1,10 @@
+.wrapper {
+  display: grid;
+  gap: 1rem;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.wrapper li::marker {
+  color: oklch(63.212% 0.25419 20.836);
+}

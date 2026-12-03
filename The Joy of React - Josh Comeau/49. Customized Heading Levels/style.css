@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-regular-webfont.woff2") format("woff2");
+  font-weight: 400;
+  font-size: normal;
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-medium-webfont.woff2") format("woff2");
+  font-weight: 500;
+  font-size: normal;
+  font-display: fallback;
+}
+
+@font-face {
+  font-family: "Wotfard";
+  src: url("assets/font/wotfard-semibold-webfont.woff2") format("woff2");
+  font-weight: 600;
+  font-size: normal;
+  font-display: fallback;
+}
+
+:root {
+  --border-color: oklch(59.987% 0.00007 271.152);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Wotfard", sans-serif;
+}
+
+body {
+  padding: 2rem 1rem;
+}
+
+.root {
+  inline-size: min(100%, 60ch);
+  margin-inline: auto;
+}
+
+article {
+  display: grid;
+  gap: 2.5rem;
+}
+
+section:has(h1) {
+  display: grid;
+  gap: 2rem;
+}
+
+h1,
+h2 {
+  padding-block-end: 0.25rem;
+  border-block-end: 1px solid var(--border-color);
+  font-family: serif;
+}
+
+h1 {
+  font-size: clamp(1.375rem, 1.3432rem + 0.8475vw, 2rem);
+}
+
+p {
+  line-height: 1.5;
+}
+
+section:has(h2) {
+  display: grid;
+  gap: 1.5rem;
+}
+
+h2 {
+  font-size: clamp(1.25rem, 1.2373rem + 0.339vw, 1.5rem);
+  font-weight: 500;
+}
+
+section:has(h3) {
+  display: grid;
+  gap: 1rem;
+}
+
+h3 {
+  font-size: clamp(1.125rem, 1.1186rem + 0.1695vw, 1.25rem);
+}
