@@ -1,0 +1,34 @@
+button {
+  background-color: oklch(28.549% 0.07392 305.285);
+  inline-size: min(100%, 15rem);
+  block-size: 3.5rem;
+  border: none;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  display: flex;
+  color: oklch(1 0 0);
+  font-size: clamp(0.875rem, 0.8623rem + 0.339vw, 1.125rem);
+  cursor: pointer;
+}
+
+.icon-wrapper {
+  background-color: oklch(42.58% 0.07697 305.844);
+  padding-inline: 0.75rem;
+  border-radius: 0.25rem;
+  display: grid;
+  place-items: center;
+  transition: background-color 350ms;
+}
+
+.children-wrapper {
+  inline-size: 100%;
+  align-self: center;
+}
+
+button:hover .icon-wrapper {
+  background-color: oklch(57.011% 0.10172 305.663);
+}
+
+button:active .icon-wrapper {
+  transform: scale(0.9);
+}
